@@ -7,6 +7,6 @@
 
 3. Flash the device, and reboot it
 
-    fastboot -w update <image>
+    fastboot -w update \<image\>
 
     fastboot continue
