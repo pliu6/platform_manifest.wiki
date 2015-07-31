@@ -6,3 +6,5 @@
     lunch aosp_hammerhead-userdebug
     make clean
     make updatepackage
+
+If everything goes properly, we will get the image in out/target/product/hammerhead with name aosp_hammerhead-img*.zip
